@@ -68,60 +68,61 @@ split into +x and −x and shared within the system
 Self-study notes for AP Physics C, mainly written in Grade 11. A few small diagrams were adapted from online sources.
 
 <p align="center">
-  <img src="physC/∑ physC-01.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-01.jpg" alt="physC-01" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-02.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-02.jpg" alt="physC-02" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-03.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-03.jpg" alt="physC-03" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-04.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-04.jpg" alt="physC-04" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-05.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-05.jpg" alt="physC-05" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-06.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-06.jpg" alt="physC-06" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-07.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-07.jpg" alt="physC-07" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-08.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-08.jpg" alt="physC-08" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-09.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-09.jpg" alt="physC-09" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-10.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-10.jpg" alt="physC-10" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-11.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-11.jpg" alt="physC-11" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-12.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-12.jpg" alt="physC-12" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-13.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-13.jpg" alt="physC-13" width="75%">
 </p>
 
 <p align="center">
-  <img src="∑ physC-14.jpg" alt="aa" width="75%">
+  <img src="physC/∑ physC-14.jpg" alt="physC-14" width="75%">
 </p>
+
 
 ## Modulus
 
