@@ -1,7 +1,7 @@
 # quirky-thoughts
 random math/physics-related gathering
 
-## Quantum Dynamics: is ψ ontic or epistemic? (amateur's minor inquiry)
+## amateur's minor inquiry in Quantum Mechanics
 
 ### Wavefunction ψ (ψ-epistemic vs. ψ-ontic)
 ```
