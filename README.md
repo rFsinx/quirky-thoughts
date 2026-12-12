@@ -19,7 +19,7 @@ weak-field (General Relativity) → Maxwell-like form → gravitational waves (s
 curiosity: is g field ↔ B_g field ?
 ```
 
-### 3. Temperature ↔ electricity ↔ magnetism
+### 3. temperature ↔ electricity ↔ magnetism
 ```
 ΔT → E (Seebeck)
 ΔE → T (Peltier)
