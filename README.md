@@ -1,6 +1,16 @@
 # quirky-thoughts
 random math/physics-related gathering
 
+## Quantum Dynamics: is ψ ontic or epistemic? (amateur's minor inquiry)
+
+### Wavefunction ψ (ψ-epistemic vs. ψ-ontic)
+```
+Schrödinger first saw the electron not as a particle but as a smeared charge density (a gradient), not a point.
+Feynman's mentor (Wheeler) proposed the one-electron universe — all electrons are one electron.
+Surely an exaggeration, but maybe it holds locally.
+Question: if a single electron actually had a continuous local position, would the math come out the same?
+```
+
 ## Mutual Induction
 
 ### 1. electricity ↔ magnetism
@@ -36,7 +46,6 @@ unifying principle:
 - symmetry → conservation (Noether): sum stays constant (often 0)
 - symmetry → reciprocity (Onsager–Casimir): A→B = B→A
 ```
-
 
 
 ## Infinitesimals and Monads
