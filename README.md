@@ -1,61 +1,43 @@
 # quirky-thoughts
 random math/physics-related gathering
 
-## Hidden Terms & Mutual Induction
+## Mutual Induction
 
-A induces B, and B induces A.
-Small constants hide these effects until someone looks for them.
-
-### 1. Displacement current (1/c²)
+### 1. electricity ↔ magnetism
 ```
-changing B → E (Faraday)
-changing E → B (Ampère–Maxwell, μ₀ε₀ ∂E/∂t = (1/c²) ∂E/∂t)
-→ mutual induction → EM waves
-hidden because 1/c² is tiny → found by Maxwell (1865) from symmetry
+ΔE → B (Ampère–Maxwell)
+ΔB → E (Faraday)
+
+conclusion: E field ↔ B field
 ```
 
-### 2. Gravitomagnetism (G × 1/c²)
+### 2. gravity ↔(?) magnetism
 ```
-moving mass → gravitomagnetic field (like moving charge → B)
-weak-field GR → Maxwell-like equations → gravitational waves
-hidden twice: G is tiny, then × v²/c²
-measured: Gravity Probe B (2011)
+Δg → B_g (∥ ∂E/∂t → B; weak g field only)
+weak-field (General Relativity) → Maxwell-like form → gravitational waves (speed: c)
+
+curiosity: is g field ↔ B_g field ?
 ```
 
 ### 3. Temperature ↔ electricity ↔ magnetism
 ```
-ΔT → ΔV               (Seebeck: hot/cold difference makes voltage)
-I → ΔT                (Peltier: current moves heat → reverse of Seebeck)
+ΔT → E (Seebeck)
+ΔE → T (Peltier)
 
-ΔT + B → ΔV ⊥         (Nernst: magnet pushes the voltage sideways)
-I + B → ΔT ⊥          (Ettingshausen: reverse of Nernst)
+ΔT (amidst B) → E (Nernst)
+ΔE (amidst B) → T (Ettingshausen)
 
-ΔB → ΔT               (magnetocaloric: magnet on/off heats or cools a magnetic material)
-ΔT → spin flow        (spin Seebeck: hot/cold difference moves electron spins)
+ΔB → T (magnetocaloric)
+ΔT → B (...???)
 
-A → B strength = B → A strength   (Onsager reciprocity)
+my intuition: maybe everything is linked to each other / some general pattern may govern random occurrences
 
-⊥ : heat (or current) along x, B along z → result along y
-    moving charges feel F = qv × B → pushed sideways (same idea as the Hall effect)
+unifying principle:
+- symmetry → conservation (Noether): sum stays constant (often 0)
+- symmetry → reciprocity (Onsager–Casimir): A→B = B→A
 ```
 
-### 4. Energy as common currency
-```
-E → ε₀E²/2            (energy stored per volume in an electric field)
-B → B²/(2μ₀)          (energy stored per volume in a magnetic field)
-T → k_B T             (temperature = average energy per particle; ½k_B T per direction of motion)
-m → mc²               (mass is energy)
-ω → ħω                (frequency of light is energy)
 
-constants (ε₀, μ₀, k_B, c, ħ) = exchange rates between units
-1/(μ₀ε₀) = c²         (electric ↔ magnetic exchange rate = speed of light)
-```
-
-reverse induction ← time-reversal symmetry (Onsager; with B: L_AB(B) = L_BA(−B))
-
-my intuition: maybe everything starts from 0,
-split into +x and −x and shared within the system
-(e.g., explosion: p_net = 0 → +p, −p; pair production; zero-energy universe hypothesis)
 
 ## Infinitesimals and Monads
 
